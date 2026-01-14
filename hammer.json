@@ -1,0 +1,22 @@
+{
+    "version": "0.2.2",
+    "architecture": {
+        "64bit": {
+            "url": "https://o.xdb.be/hammer/release/v0.2.2/hammer_Windows_x86_64.zip",
+            "bin": [
+                "hammer.exe"
+            ],
+            "hash": "594d2091bebf85b51f684444d37b27a6ae51cb828b375d1726ac02b39b3c03f8"
+        },
+        "arm64": {
+            "url": "https://o.xdb.be/hammer/release/v0.2.2/hammer_Windows_arm64.zip",
+            "bin": [
+                "hammer.exe"
+            ],
+            "hash": "575dc17e0426227780bd5e7844bd9df2d4fd92ae9cde4ffe2d79f14d476aa39e"
+        }
+    },
+    "homepage": "https://nodezero.at",
+    "license": "unfree",
+    "description": "Tool for CTF challenge authors"
+}
